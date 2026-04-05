@@ -1,0 +1,1 @@
+Foi implementado tanto as cores, quanto a criação do HTML e React.js, além disso foi notado o erro no setMode, que deveria ser setMode, e estava SetMode.
